@@ -1,7 +1,7 @@
 # 用語
 
 * シンボル symbol
-  * //list[][] とか @<list>{} とかの list の部分のこと
+  * //list[][] とか @&lt;list&gt;{} とかの list の部分のこと
 * ラベル label
   * ={hoge} ほげ とか //list[hoge][] とかの hoge のような要素の名前のこと
 * ルール rule
